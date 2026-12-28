@@ -24,7 +24,7 @@ matplotlib==3.11.2
 langchain-community==0.3.27
 langchain-core==1.9.5
 ollama==0.6.2
-numpy==2.4.6
+numpy==2.5.5
 pydantic==2.13.5
 
 psycopg[binary]==3.3.6
