@@ -1,4 +1,4 @@
-streamlit==1.54.0
+streamlit==1.69.0
 langchain==1.6.0
 faiss-cpu==1.16.1
 PyPDF2==3.0.1
